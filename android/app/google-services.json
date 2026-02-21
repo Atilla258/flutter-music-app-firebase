@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "804348437589",
+    "project_id": "atillamusicapp",
+    "storage_bucket": "atillamusicapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804348437589:android:25923a1acf3e0653c3a0dc",
+        "android_client_info": {
+          "package_name": "com.example.musicapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwYQIX1ZvnxppC0x41qK08_Mu3z1jjaeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
